@@ -1,0 +1,6 @@
+board:
+  name: sparkfun_thing_plus_rp2040
+  full_name: SparkFun Thing Plus RP2040
+  vendor: sparkfun
+  socs:
+  - name: rp2040

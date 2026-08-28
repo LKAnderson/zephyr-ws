@@ -1,0 +1,20 @@
+# Freestanding manifest for this workspace.
+#
+# zephyr and all of its HAL/module dependencies are pulled in by importing
+# zephyr's own manifest, pinned to the revision below. Everything that
+# results from `west update` (zephyr/, modules/, bootloader/, tools/) is
+# gitignored here on purpose - it's reproducible from this file.
+#
+# Apps are not declared as projects here. Clone each app's own repo
+# directly into apps/<name> as needed (see apps/README.md).
+
+manifest:
+  remotes:
+    - name: zephyrproject-rtos
+      url-base: https://github.com/zephyrproject-rtos
+
+  projects:
+    - name: zephyr
+      remote: zephyrproject-rtos
+      revision: 4b02c5d60ae620fb23cbea58516e3ea7388c2f75
+      import: true
